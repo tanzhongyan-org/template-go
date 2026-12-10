@@ -50,8 +50,8 @@ github.com/envoyproxy/go-control-plane v0.9.0/go.mod h1:YTl/9mNaCwkRvm6d1a2C3ymF
 github.com/envoyproxy/go-control-plane v0.9.1-0.20191026205805-5f8ba28d4473/go.mod h1:YTl/9mNaCwkRvm6d1a2C3ymFceY/DCBVvsKhRF0iEA4=
 github.com/envoyproxy/go-control-plane v0.9.4/go.mod h1:6rpuAdCZL397s3pYoYcLgu1mIlRU8Am5FuJP05cCM98=
 github.com/envoyproxy/protoc-gen-validate v0.1.0/go.mod h1:iSmxcyjqTsJpI2R4NaDN7+kN2VEUnK/pcBlmesArF7c=
-github.com/evilmartians/lefthook/v2 v2.2.3 h1:GsWvjDOxbdaM6SNfhLeFAeyNYc4cHHWr0Us4kXw4Alo=
-github.com/evilmartians/lefthook/v2 v2.2.3/go.mod h1:+c/RRGy7F3c2GYzn4AlaI6nEC5VdNKQjxgoibjtkhfg=
+github.com/evilmartians/lefthook/v2 v2.2.4 h1:ZA3JGXf9P9ADVBmaw7JmqSTJ+vdFRBghTkECJjUUjiU=
+github.com/evilmartians/lefthook/v2 v2.2.4/go.mod h1:+c/RRGy7F3c2GYzn4AlaI6nEC5VdNKQjxgoibjtkhfg=
 github.com/fatih/color v1.18.0 h1:S8gINlzdQ840/4pfAwic/ZE0djQEH3wM94VfqLTZcOM=
 github.com/fatih/color v1.18.0/go.mod h1:4FelSpRwEGDpQ12mAdzqdOukCy4u8WUtOY6lkT/6HfU=
 github.com/fatih/structtag v1.2.0 h1:/OdNE99OxoI/PqaW/SuSK9uxxT3f/tcSZgon/ssNSx4=
